@@ -149,7 +149,7 @@ while(gen_no<max_gen):
 #Lets plot the final front now
 function1 = [i * -1 for i in function1_values]
 function2 = [j * -1 for j in function2_values]
-plt.xlabel('Function 1', fontsize=15)
-plt.ylabel('Function 2', fontsize=15)
+plt.xlabel('-Function 1', fontsize=15)
+plt.ylabel('-Function 2', fontsize=15)
 plt.scatter(function1, function2)
 plt.show()
